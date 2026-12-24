@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "mar-perola",
+      "name": "Mar & pérola",
+      "category": "mar",
+      "description": "Branco com conchas, estrelas e detalhes dourados.",
+      "startingPrice": null,
+      "images": [
+        "assets/images/products/422cc0230779d119.jpg"
+      ],
+      "active": true,
+      "inspirationOnly": true
+    },
+    {
+      "id": "floral-ambar",
+      "name": "Floral âmbar",
+      "category": "floral",
+      "description": "Flores e pedrarias em uma composição de tons quentes.",
+      "startingPrice": null,
+      "images": [
+        "assets/images/products/9e148b13bbb29d05.jpg"
+      ],
+      "active": true,
+      "inspirationOnly": true
+    },
+    {
+      "id": "brilho-prateado",
+      "name": "Toque prateado",
+      "category": "floral",
+      "description": "Uma inspiração com detalhes luminosos para o seu par.",
+      "startingPrice": null,
+      "images": [
+        "assets/images/products/3d89dcb3109541b6.jpg"
+      ],
+      "active": true,
+      "inspirationOnly": true
+    },
+    {
+      "id": "mar-azul",
+      "name": "Mar em azul",
+      "category": "mar",
+      "description": "Azul vibrante e elementos dourados em destaque.",
+      "startingPrice": null,
+      "images": [
+        "assets/images/products/63b6d867f8b855c5.jpg"
+      ],
+      "active": true,
+      "inspirationOnly": true
+    },
+    {
+      "id": "preto-floral",
+      "name": "Preto floral",
+      "category": "floral",
+      "description": "Flores e pedrarias em preto com detalhes dourados.",
+      "startingPrice": null,
+      "images": [
+        "assets/images/products/1f784bcf6f60d546.jpg"
+      ],
+      "active": true,
+      "inspirationOnly": true
+    },
+    {
+      "id": "rosa-delicado",
+      "name": "Rosa delicado",
+      "category": "floral",
+      "description": "Detalhes artesanais que trazem personalidade ao modelo.",
+      "startingPrice": null,
+      "images": [
+        "assets/images/products/2e4b441646302c2b.jpg"
+      ],
+      "active": true,
+      "inspirationOnly": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "modelo-exemplo",
+  "slug": "modelo-exemplo",
+  "name": "Nome do modelo",
+  "description": "Descrição real do produto.",
+  "category": "a-definir",
+  "startingPrice": null,
+  "currency": "BRL",
+  "images": [],
+  "customization": {
+    "colors": [],
+    "sizes": [],
+    "finishes": []
+  },
+  "active": false
+}
