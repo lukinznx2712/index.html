@@ -8,9 +8,9 @@ const server = http.createServer(async (req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
     if (!/^localhost(?::\d+)?$|^127\.0\.0\.1(?::\d+)?$/.test(req.headers.host || '')) { res.writeHead(403); res.end('Host inválido'); return; }
-    if(pathname.startsWith('/api/admin/')||pathname==='/api/site-settings'){ await authApi(req,res,pathname);return; }
+    if(pathname.startsWith('/api/')){ await authApi(req,res,pathname);return; }
     const publicAdmin=['/admin/login.html','/admin/js/login.js','/admin/js/password-toggle.js','/admin/css/admin.css'];
-    if(pathname.startsWith('/admin') && !publicAdmin.includes(pathname) && !authenticated(req)){res.writeHead(302,{Location:'/admin/login.html','Cache-Control':'no-store'});res.end();return;}
+    if(pathname.startsWith('/admin') && !publicAdmin.includes(pathname) && !await authenticated(req)){res.writeHead(302,{Location:'/admin/login.html','Cache-Control':'no-store'});res.end();return;}
     const parts = pathname.split('/').filter(Boolean);
     if (parts.some(part => part.startsWith('.')) || ['server','docs','tests','node_modules'].includes(parts[0])) { res.writeHead(404); res.end('Não encontrado'); return; }
     const path = resolve(root, '.' + pathname + (pathname.endsWith('/') ? 'index.html' : ''));
