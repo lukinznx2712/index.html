@@ -1,0 +1,1 @@
+export const siteConfig = Object.freeze({ name: 'chicnelos', whatsappNumber: '5511980678341', instagramUrl: 'https://www.instagram.com/chicnelosp/', whatsappMessage: 'Olá! Gostaria de personalizar meu par com a chicnelos.' });
