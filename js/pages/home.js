@@ -2,7 +2,7 @@ import {getSiteDesign} from '../services/design-service.js';
 import { getBanners } from '../services/banner-service.js';
 const $ = selector => document.querySelector(selector);
 const design=await getSiteDesign();
-const slides = getBanners().map((slide,index)=>({...slide,title:design.banners[index].title.split('\n'),eyebrow:design.banners[index].eyebrow,description:design.banners[index].description.split('\n'),cta:design.banners[index].cta}));
+const slides = (await getBanners()).map((slide,index)=>({...slide,title:design.banners[index].title.split('\n'),eyebrow:design.banners[index].eyebrow,description:design.banners[index].description.split('\n'),cta:design.banners[index].cta}));
 let slideIndex = 0;
 function setLines(element, lines) { element.replaceChildren(); lines.forEach((line, i) => { if (i) element.append(document.createElement('br')); element.append(document.createTextNode(line)); }); }
 function showSlide(index) {
